@@ -48,6 +48,7 @@ Full 31-scenario metrics (`AP50`, `AP75`, `AP_Small`, `AP_Medium`, `AP_Large`, t
 | **Daytime** | ![Day Baseline](assets/samples/1_Baseline_b1c9c847-3bda4659.jpg) | ![Day 2-bit F+HE](assets/samples/Kuant_2bit_Filter_HE_b1c9c847-3bda4659.jpg)<br>*`Kuant_2bit_Filter_HE` (15.43%)* | ![Day CLAHE](assets/samples/3_HE_b1c9c847-3bda4659.jpg)<br>*`3_HE` (28.10%)* |
 | **Dawn/Dusk** | ![Dusk Baseline](assets/samples/1_Baseline_b1ceb32e-51852abe.jpg) | ![Dusk F+K 2-bit](assets/samples/Filter_Kuant_2bit_b1ceb32e-51852abe.jpg)<br>*`Filter_Kuant_2bit` (11.27% — lowest)* | ![Dusk K+F+HE 2-bit](assets/samples/Kuant_2bit_Filter_HE_b1ceb32e-51852abe.jpg)<br>*`Kuant_2bit_Filter_HE` (15.43% — best 2-bit)* |
 | **Night** | ![Night Baseline](assets/samples/1_Baseline_b1c81faa-c80764c5.jpg) | ![Night F+K 2-bit](assets/samples/Filter_Kuant_2bit_b1c81faa-c80764c5.jpg)<br>*`Filter_Kuant_2bit` (11.27% — lowest)* | ![Night K+F+HE 2-bit](assets/samples/Kuant_2bit_Filter_HE_b1c81faa-c80764c5.jpg)<br>*`Kuant_2bit_Filter_HE` (15.43% — best 2-bit)* |
+
 *(Evaluated across all three official BDD100K `timeofday` categories: `daytime`, `dawn/dusk`, and `night`.)*
 
 ---
