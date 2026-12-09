@@ -36,10 +36,10 @@ Full 31-scenario metrics (`AP50`, `AP75`, `AP_Small`, `AP_Medium`, `AP_Large`, t
 ## Visual & Luminance Analysis
 
 ### Luminance Histogram & CDF (Baseline vs. CLAHE)
-![Histogram Baseline vs CLAHE](assets/hist_baseline_vs_3he.png)
+![Histogram Baseline vs CLAHE](assets/Histogram_CDF_Baseline_vs_3HE.png)
 
 ### Luminance Recovery under Extreme 2-bit Quantization
-![Histogram 2-bit vs 2-bit Filter HE](assets/hist_2bit_vs_2bit_f_he.png)
+![Histogram 2-bit vs 2-bit Filter HE](assets/Histogram_CDF_Kuant2bit_vs_Kuant2bitFilterHE.png)
 
 *(Evaluated across all three official BDD100K `timeofday` categories: `daytime`, `dawn/dusk`, and `night`.)*
 
